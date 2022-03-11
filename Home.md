@@ -4,7 +4,7 @@ by Mathieu Fortin, Jean-François Lavoie and Rémi Saint-Amant, Canadian Forest 
 
 ## Introduction
 
-The biosimclient library is a Java client that provides a connection to a Web API, which implements the [BioSIM](https://cfs.nrcan.gc.ca/projects/133) application developed by the Canadian Forest Service. This library is the back-end of an [R package](https://sourceforge.net/p/mrnfforesttools/biosimclient/wiki/BioSIM-R/), but it can be used independently.
+The biosimclient library is a Java client that provides a connection to a Web API, which implements the [BioSIM](https://cfs.nrcan.gc.ca/projects/133) application developed by the Canadian Forest Service. This library is the back-end of an [R package](https://github.com/RNCan/BioSimClient_R/wiki), but it can be used independently.
 
 ## How to use it
 The entry point for the Java client is the BioSimClient class. It contains the following static methods:
