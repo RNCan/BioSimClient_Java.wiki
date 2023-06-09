@@ -10,6 +10,16 @@ The biosimclient library is a Java client that provides a connection to a Web AP
 
 Fortin, M., J.-F. Lavoie, J. Régnière and R. Saint-Amant. 2022. A Web API for weather generation and pest development simulation in North America. Environmental Modelling & Software 157: 105476 doi: [10.1016/j.envsoft.2022.105476](https://doi.org/10.1016/j.envsoft.2022.105476) (Open Access)
 
+## How to install it
+
+The biosimclient library is available on [Maven central](https://central.sonatype.com/artifact/io.github.cwfc-ccfb/biosimclient). If your Java project is using gradle, the following line in your build.gradle file will automatically import the library:
+
+```
+implementation group: 'io.github.cwfc-ccfb', name: 'biosimclient', version: '1.1.2'
+```
+
+**IMPORTANT:** You can force gradle to import a particular version through the version parameter. In this case, the version to be imported is 1.1.2.
+
 ## How to use it
 
 The entry point for the Java client is the BioSimClient class. It contains the following static methods:
