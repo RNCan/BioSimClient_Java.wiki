@@ -15,10 +15,10 @@ Fortin, M., J.-F. Lavoie, J. Régnière and R. Saint-Amant. 2022. A Web API for 
 The biosimclient library is available on [Maven central](https://central.sonatype.com/artifact/io.github.cwfc-ccfb/biosimclient). If your Java project is using gradle, the following line in your build.gradle file will automatically import the library:
 
 ```
-implementation group: 'io.github.cwfc-ccfb', name: 'biosimclient', version: '1.1.2'
+implementation group: 'io.github.cwfc-ccfb', name: 'biosimclient', version: '[1.1.2,)'    
 ```
 
-**IMPORTANT:** You can force gradle to import a particular version through the version parameter. In this case, the version to be imported is 1.1.2.
+**IMPORTANT:** You can force gradle to import a particular version through the version parameter. In this case, the version to be imported the latest version after 1.1.2.
 
 ## How to use it
 
